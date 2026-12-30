@@ -15,19 +15,16 @@
 
 # DO clean up gigs once they are passed, to ensure the website can react accordingly.
 
-- name: Unity March
-  date: 2026-10-17
-  place: Manzil Way to Bonn Square
-  free: Y
-- name: Autumn Fair
-  date: 2026-10-24
-  place: Harcourt Arboretum (Nuneham Courtenay)
-  link: https://www.obga.ox.ac.uk/event/autumn-fair-harcourt-arboretum
-- name: Lights Parade
-  date: 2026-11-14
-  place: Rose Hill Community Centre
-  free: Y
-- name: Christmas Fair
-  date: 2026-12-05
-  place: Oxford Botanic Gardens
+- name: Witney Food Festival
+  date: 2027-05-15
+  place: Church Green (Witney)
+  link: https://www.wfofad.co.uk
+- name: Frizz Fest
+  date: 2027-07-17
+  place: The Isis Farmhouse
+  link: https://oxfordgigs.co.uk/event/1792392527205x478180486936888640
+- name: Truck Festival
+  date: 2027-07-24
   days: 2
+  place: Hill Farm
+  link: https://truckfestival.com/
